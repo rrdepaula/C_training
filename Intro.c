@@ -1,4 +1,25 @@
 
+
+"""
+
+Os componentes típicos de um arquivo-fonte do programa são:
+1.	 O arquivo começa com alguns comentários que descrevem o propósito do módulo e informação adicional, como nome do autor e data e nome do arquivo. Os comentários começam com /* e terminam com
+*/.
+2.	 Ordens ao pré-processador, conhecidas como diretivas do pré-processador. Normalmente, incluem
+arquivos de cabeçalho e definição de constantes.
+3.	 Declarações de variáveis e funções visíveis em todo o arquivo. Em outras palavras, os nomes dessas
+variáveis e funções podem ser utilizados em qualquer função desse arquivo. Caso se deseje limitar a
+visibilidade das variáveis e funções somente a esse módulo, deve ser colocado diante de seus nomes o
+prefixo static; caso contrário, a palavra reservada extern indica que os elementos são declarados e
+definidos em outro arquivo.
+4.	 O resto do arquivo inclui definições das funções (seu corpo). Dentro de um corpo de uma função, podem
+ser definidas variáveis que são locais à função e que somente existem no código da função que se está
+executando.
+
+"""
+
+
+
 #include <stdio.h>
 int main ()
 {
