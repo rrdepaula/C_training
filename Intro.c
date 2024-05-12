@@ -1,4 +1,12 @@
 
+#include <stdio.h>
+int main ()
+{
+ printf (“;Olá mundo!”);
+ return 0;
+}
+
+
 //______________ Variables
 
 int main(void) {
