@@ -1,10 +1,10 @@
 
 
-"""
+/*
 
 Os componentes típicos de um arquivo-fonte do programa são:
-1.	 O arquivo começa com alguns comentários que descrevem o propósito do módulo e informação adicional, como nome do autor e data e nome do arquivo. Os comentários começam com /* e terminam com
-*/.
+1.	 O arquivo começa com alguns comentários que descrevem o propósito do módulo e informação adicional, como nome do autor e data e nome do arquivo.
+Os comentários começam com /* e terminam com * /.
 2.	 Ordens ao pré-processador, conhecidas como diretivas do pré-processador. Normalmente, incluem
 arquivos de cabeçalho e definição de constantes.
 3.	 Declarações de variáveis e funções visíveis em todo o arquivo. Em outras palavras, os nomes dessas
@@ -16,20 +16,20 @@ definidos em outro arquivo.
 ser definidas variáveis que são locais à função e que somente existem no código da função que se está
 executando.
 
-"""
+*/
 
 #include <stdio.h>
 
 int main ()
 {
- printf (“;Olá mundo!”);
+ printf ('Olá mundo!');
  return 0;
 }
 
 
 //______________ Variables
 
-int main(void) {
+int main2(void) {
   // Declara uma variável inteira chamada "idade"
   int idade;
  
@@ -44,7 +44,7 @@ int main(void) {
 
 //______________ Data type
 
-int main(void) {
+int main3(void) {
   // Declara uma variável inteira chamada "idade" e atribui o valor 25
   int idade = 25;
  
@@ -64,7 +64,7 @@ int main(void) {
 
 // ______________ Math
 
-int main(void) {
+int main4(void) {
 int a = 5, b = 3;
  
 int soma = a + b;
