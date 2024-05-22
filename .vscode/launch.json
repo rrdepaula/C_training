@@ -9,7 +9,7 @@
       "stopAtEntry": false,
       "externalConsole": true,
       "cwd": "c:/Users/Pichau/Documents/GitHub/C-training",
-      "program": "c:/Users/Pichau/Documents/GitHub/C-training/build/Debug/outDebug",
+      "program": "c:/Users/Pichau/Documents/GitHub/C-training/CS50_C",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
